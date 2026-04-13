@@ -1,0 +1,23 @@
+1
+00:00:02,000 --> 00:00:05,500
+Hello, welcome to the Language Immersion Engine.
+
+2
+00:00:06,000 --> 00:00:10,000
+This is your first sample lesson.
+
+3
+00:00:10,500 --> 00:00:15,000
+Tap any subtitle line to jump to that moment in the audio.
+
+4
+00:00:15,500 --> 00:00:20,000
+Long press any word to save it to your vocabulary.
+
+5
+00:00:20,500 --> 00:00:26,000
+Your saved words will appear in the Review screen with spaced repetition.
+
+6
+00:00:26,500 --> 00:00:32,000
+Happy learning and enjoy your immersion experience!
